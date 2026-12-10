@@ -1,0 +1,459 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>آچارتک | نشتیابی و تشخیص ترکیدگی لوله در تهران</title>
+
+  <meta name="description" content="آچارتک، ارائه‌دهنده خدمات تخصصی نشتیابی و تشخیص ترکیدگی لوله، لوله‌بازکنی و لوله‌کشی ساختمان با تجهیزات پیشرفته در مرکز و غرب تهران.">
+
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#111111">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background: #f8f8f8;
+      color: #222;
+      line-height: 2;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      padding: 18px 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      border-bottom: 3px solid #d4a52c;
+    }
+
+    .logo {
+      color: #e7bd50;
+      font-size: 29px;
+      font-weight: bold;
+    }
+
+    .logo small {
+      display: block;
+      color: white;
+      font-size: 11px;
+      font-weight: normal;
+      letter-spacing: 2px;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #e7bd50;
+    }
+
+    .hero {
+      background: linear-gradient(120deg, #111, #29251b);
+      color: white;
+      text-align: center;
+      padding: 85px 20px;
+    }
+
+    .hero h1 {
+      color: #e7bd50;
+      font-size: 32px;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      max-width: 720px;
+      margin: auto;
+      color: #eee;
+      font-size: 17px;
+    }
+
+    .buttons {
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      padding: 12px 27px;
+      border-radius: 7px;
+      font-weight: bold;
+      display: inline-block;
+    }
+
+    .gold {
+      background: #e0b442;
+      color: #111;
+    }
+
+    .green {
+      background: #168c51;
+      color: white;
+    }
+
+    .section {
+      padding: 55px 7%;
+      text-align: center;
+    }
+
+    .section h2 {
+      font-size: 25px;
+      margin-bottom: 12px;
+      color: #242424;
+    }
+
+    .line {
+      width: 75px;
+      height: 4px;
+      background: #d4a52c;
+      margin: 12px auto 30px;
+      border-radius: 5px;
+    }
+
+    .intro {
+      max-width: 850px;
+      margin: auto;
+      color: #555;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .service {
+      background: white;
+      padding: 28px 20px;
+      border-radius: 12px;
+      border: 1px solid #eee;
+      box-shadow: 0 4px 15px rgba(0,0,0,.05);
+    }
+
+    .service .symbol {
+      font-size: 38px;
+      margin-bottom: 10px;
+    }
+
+    .service h3 {
+      color: #a77c17;
+      margin-bottom: 10px;
+    }
+
+    .dark-section {
+      background: #171717;
+      color: white;
+    }
+
+    .dark-section h2 {
+      color: #e7bd50;
+    }
+
+    .dark-section p {
+      max-width: 800px;
+      margin: auto;
+      color: #ddd;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 18px;
+      margin-top: 30px;
+    }
+
+    .feature {
+      padding: 20px;
+      border: 1px solid #50452a;
+      border-radius: 10px;
+      color: #f1d17d;
+    }
+
+    .contact {
+      background: #fff;
+    }
+
+    .contact p {
+      margin: 12px auto;
+    }
+
+    .phone {
+      color: #a77c17;
+      font-size: 25px;
+      font-weight: bold;
+      direction: ltr;
+      display: inline-block;
+    }
+
+    footer {
+      background: #111;
+      color: #bbb;
+      text-align: center;
+      padding: 25px 15px;
+      font-size: 13px;
+    }
+
+    .mobile-bar {
+      display: none;
+    }
+
+    @media(max-width:650px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 13px;
+      }
+
+      .hero {
+        padding: 60px 18px;
+      }
+
+      .hero h1 {
+        font-size: 25px;
+      }
+
+      .hero p {
+        font-size: 15px;
+      }
+
+      .section {
+        padding: 42px 18px;
+      }
+
+      .mobile-bar {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        right: 0;
+        left: 0;
+        z-index: 100;
+        background: #111;
+        padding: 10px;
+        gap: 10px;
+      }
+
+      .mobile-bar a {
+        flex: 1;
+        text-align: center;
+        padding: 8px 4px;
+        border-radius: 6px;
+        font-weight: bold;
+        font-size: 14px;
+      }
+
+      body {
+        padding-bottom: 65px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    آچارتک
+    <small>ACHARTECH</small>
+  </div>
+
+  <nav>
+    <a href="#home">صفحه اصلی</a>
+    <a href="#services">خدمات ما</a>
+    <a href="#about">درباره ما</a>
+    <a href="#contact">تماس با ما</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <h1>آچارتک، متخصص خدمات تأسیسات ساختمان</h1>
+
+  <p>
+    نشتیابی و تشخیص ترکیدگی لوله، لوله‌بازکنی و لوله‌کشی ساختمان
+    با استفاده از تجهیزات پیشرفته و اجرای تخصصی خدمات.
+  </p>
+
+  <div class="buttons">
+    <a class="btn gold" href="tel:09127410061">
+      تماس فوری
+    </a>
+
+    <a class="btn green"
+       href="https://wa.me/989127410061">
+      ارتباط در واتساپ
+    </a>
+  </div>
+</section>
+
+<section class="section">
+  <h2>خدمات تخصصی آچارتک</h2>
+  <div class="line"></div>
+
+  <p class="intro">
+    ارائه خدمات تخصصی تأسیسات ساختمان با هدف تشخیص دقیق مشکلات،
+    کاهش خسارت و انجام تعمیرات اصولی.
+  </p>
+</section>
+
+<section class="section" id="services">
+
+  <div class="services">
+
+    <div class="service">
+      <div class="symbol">🔍</div>
+      <h3>نشتیابی لوله آب</h3>
+      <p>
+        تشخیص محل نشتی و بررسی سیستم لوله‌کشی
+        با تجهیزات تخصصی نشتیابی.
+      </p>
+    </div>
+
+    <div class="service">
+      <div class="symbol">💧</div>
+      <h3>تشخیص ترکیدگی لوله</h3>
+      <p>
+        بررسی و شناسایی محل ترکیدگی لوله‌های آب
+        با روش‌های تخصصی و تجهیزات پیشرفته.
+      </p>
+    </div>
+
+    <div class="service">
+      <div class="symbol">🔧</div>
+      <h3>لوله‌بازکنی</h3>
+      <p>
+        رفع گرفتگی لوله‌های فاضلاب و مسیرهای
+        مسدود شده با دستگاه‌های مخصوص.
+      </p>
+    </div>
+
+    <div class="service">
+      <div class="symbol">🏠</div>
+      <h3>لوله‌کشی ساختمان</h3>
+      <p>
+        اجرای خدمات لوله‌کشی جزئی و کلی
+        ساختمان و تعمیرات تأسیساتی.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section dark-section" id="about">
+
+  <h2>چرا آچارتک؟</h2>
+  <div class="line"></div>
+
+  <p>
+    ما در آچارتک تلاش می‌کنیم خدمات تأسیساتی را
+    با دقت، مسئولیت‌پذیری و قیمت مناسب ارائه دهیم.
+    استفاده از ابزارهای تخصصی و تجربه اجرایی،
+    اساس کار ماست.
+  </p>
+
+  <div class="features">
+    <div class="feature">تجهیزات پیشرفته نشتیابی</div>
+    <div class="feature">تکنسین‌های باتجربه</div>
+    <div class="feature">قیمت‌گذاری منصفانه</div>
+    <div class="feature">پیگیری و پاسخگویی</div>
+  </div>
+
+</section>
+
+<section class="section">
+
+  <h2>محدوده خدمات آچارتک</h2>
+  <div class="line"></div>
+
+  <p class="intro">
+    ارائه خدمات تأسیسات، نشتیابی و لوله‌بازکنی
+    در تمام مناطق مرکزی و غربی تهران.
+  </p>
+
+</section>
+
+<section class="section contact" id="contact">
+
+  <h2>تماس با آچارتک</h2>
+  <div class="line"></div>
+
+  <p>
+    برای دریافت مشاوره و ثبت درخواست خدمات
+    با ما تماس بگیرید.
+  </p>
+
+  <a class="phone" href="tel:09127410061">
+    09127410061
+  </a>
+
+  <div class="buttons">
+    <a class="btn gold" href="tel:09127410061">
+      تماس مستقیم
+    </a>
+
+    <a class="btn green"
+       href="https://wa.me/989127410061">
+      ارسال پیام واتساپ
+    </a>
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+  <div class="logo">آچارتک | AcharTech</div>
+
+  <p>
+    خدمات تخصصی تأسیسات ساختمان
+  </p>
+
+  <p>
+    © تمامی حقوق برای آچارتک محفوظ است.
+  </p>
+</footer>
+
+<div class="mobile-bar">
+  <a class="gold" href="tel:09127410061">
+    تماس فوری
+  </a>
+
+  <a class="green" href="https://wa.me/989127410061">
+    واتساپ
+  </a>
+</div>
+
+</body>
+      </html>
+      
